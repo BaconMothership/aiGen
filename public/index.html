@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casino Thumbnail Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Casino Thumbnail Generator</h1>
+      <p>Generate standardized 420x420 casino game thumbnails with AI</p>
+    </header>
+
+    <div id="games-container"></div>
+  </div>
+
+  <div id="editor-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Edit Thumbnail Text</h2>
+
+      <div class="editor-section">
+        <h3>Text Content</h3>
+        <div class="form-group">
+          <label>Game Name:</label>
+          <input type="text" id="edit-game-name" class="input-field">
+        </div>
+        <div class="form-group">
+          <label>Provider Name:</label>
+          <input type="text" id="edit-provider" class="input-field">
+        </div>
+      </div>
+
+      <div class="editor-section">
+        <h3>Game Name Style</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Font Size:</label>
+            <input type="number" id="game-font-size" value="32" min="10" max="60" class="input-field">
+          </div>
+          <div class="form-group">
+            <label>Y Position:</label>
+            <input type="number" id="game-y-pos" value="360" min="0" max="420" class="input-field">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Text Color:</label>
+            <input type="color" id="game-color" value="#FFFFFF" class="color-input">
+          </div>
+          <div class="form-group">
+            <label>Stroke Color:</label>
+            <input type="color" id="game-stroke-color" value="#000000" class="color-input">
+          </div>
+          <div class="form-group">
+            <label>Stroke Width:</label>
+            <input type="number" id="game-stroke-width" value="3" min="0" max="10" class="input-field">
+          </div>
+        </div>
+      </div>
+
+      <div class="editor-section">
+        <h3>Provider Name Style</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Font Size:</label>
+            <input type="number" id="provider-font-size" value="20" min="10" max="60" class="input-field">
+          </div>
+          <div class="form-group">
+            <label>Y Position:</label>
+            <input type="number" id="provider-y-pos" value="395" min="0" max="420" class="input-field">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Text Color:</label>
+            <input type="color" id="provider-color" value="#FFD700" class="color-input">
+          </div>
+          <div class="form-group">
+            <label>Stroke Color:</label>
+            <input type="color" id="provider-stroke-color" value="#000000" class="color-input">
+          </div>
+          <div class="form-group">
+            <label>Stroke Width:</label>
+            <input type="number" id="provider-stroke-width" value="2" min="0" max="10" class="input-field">
+          </div>
+        </div>
+      </div>
+
+      <div class="editor-preview">
+        <h3>Preview</h3>
+        <canvas id="preview-canvas" width="420" height="420"></canvas>
+      </div>
+
+      <div class="modal-actions">
+        <button id="apply-changes" class="btn btn-primary">Apply Changes</button>
+        <button id="reset-defaults" class="btn btn-secondary">Reset to Defaults</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

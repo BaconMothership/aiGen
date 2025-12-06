@@ -1,0 +1,64 @@
+================================================================================
+                         QUICK START GUIDE
+================================================================================
+
+UPLOAD TO YOUR WEBSITE (EASIEST)
+---------------------------------
+1. Upload these files to your web server:
+   - index.html
+   - app.js
+   - styles.css
+   - games.json
+
+2. Visit: https://yoursite.com/index.html
+
+3. Done! Share the link with anyone.
+
+
+RUN LOCALLY FOR TESTING
+------------------------
+Option 1 - Python (if you have Python installed):
+   1. Open terminal/command prompt in this folder
+   2. Run: python -m http.server 8000
+   3. Visit: http://localhost:8000
+
+Option 2 - Node.js (if you have Node.js installed):
+   1. Open terminal/command prompt in this folder
+   2. Run: npx http-server -p 8000
+   3. Visit: http://localhost:8000
+
+Option 3 - VS Code:
+   1. Install "Live Server" extension
+   2. Right-click index.html
+   3. Select "Open with Live Server"
+
+
+⚠️  IMPORTANT NOTES  ⚠️
+------------------------
+- 🚫 DO NOT double-click index.html to open it!
+- ✅ You MUST use a web server (see options above)
+- ✅ All files must be in the same folder
+- ✅ Requires internet connection (loads images via CORS proxy)
+- ✅ Browser must support JavaScript, Canvas API, and Fetch API
+
+WHY YOU NEED A WEB SERVER:
+Browser security blocks loading local files (games.json) and external images
+when opening index.html directly. A web server solves this.
+
+
+HOW TO USE THE APP
+------------------
+1. Page loads with game list
+2. Click "Use Original + Text" for quick results
+3. Click "Generate with AI" for AI-created variations
+4. Click "Edit Text" to customize styling
+5. Click "Download PNG" to save
+
+That's it!
+
+
+NEED HELP?
+----------
+Read README.txt for detailed information and troubleshooting.
+
+================================================================================
